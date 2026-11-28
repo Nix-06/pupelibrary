@@ -1,0 +1,609 @@
+
+/* LOGIN PAGE */
+
+.login-container {
+    overflow: hidden;
+}
+
+
+/* LEFT SIDE: BRANDING */
+
+.brand-panel {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    border-right: 1px solid #a52a2a;
+    padding: 50px 25px;
+    overflow: hidden;
+}
+
+.brand-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    margin-top: 70px;
+}
+
+.logo-placeholder {
+    width: 220px;
+    height: 220px;
+    border: 2px solid #111;
+    border-radius: 50%;
+    margin: 0 auto 30px;
+}
+
+.brand-title {
+    color: #941919;
+    font-size: clamp(36px, 4vw, 66px);
+    font-weight: 800;
+    margin-bottom: 0;
+}
+
+.campus-name {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 0;
+}
+
+.campus-name span {
+    width: 80px;
+    height: 1px;
+    background-color: #a52a2a;
+}
+
+.campus-name h2 {
+    font-size: clamp(18px, 2vw, 28px);
+    font-weight: 700;
+    margin: 0;
+    white-space: nowrap;
+}
+
+.brand-description {
+    font-size: clamp(16px, 1.8vw, 25px);
+    font-style: italic;
+    line-height: 1.5;
+    margin-top: 18px;
+}
+
+.campus-image {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 70%;
+    height: 36%;
+    object-fit: cover;
+    object-position: left bottom;
+    opacity: 0.45;
+    z-index: 1;
+}
+
+
+/* LOGIN PANEL */
+
+.login-panel {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 635px;
+    background-color: #fff;
+    padding: 50px 66px;
+    border-radius: 26px;
+    box-shadow: 3px 5px 8px rgba(0, 0, 0, 0.25);
+}
+
+.login-title {
+    color: #941919;
+    font-size: clamp(30px, 3.2vw, 52px);
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.login-subtitle {
+    font-size: clamp(15px, 1.7vw, 25px);
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+
+/* LOGIN INPUT FIELDS */
+
+.login-input-group {
+    height: 58px;
+    margin-bottom: 22px;
+    background-color: #ebebeb;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.login-input-group .input-group-text {
+    background-color: #ebebeb;
+    border: none;
+    font-size: 24px;
+    padding: 0 18px;
+}
+
+.login-input-group .form-control {
+    background-color: #ebebeb;
+    border: none;
+    font-size: 17px;
+    box-shadow: none;
+}
+
+.login-input-group .form-control:focus {
+    background-color: #ebebeb;
+}
+
+.password-toggle {
+    cursor: pointer;
+    color: #111;
+}
+
+
+/* FORGOT PASSWORD */
+
+.forgot-password {
+    text-align: right;
+    margin-top: 0;
+    margin-bottom: 24px;
+}
+
+.forgot-password a {
+    color: #111;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.forgot-password a:hover {
+    color: #941919;
+}
+
+
+/* LOGIN BUTTON */
+
+.login-button {
+    width: 100%;
+    height: 58px;
+    background-color: #a52a2a;
+    color: #fff;
+    border: 1px solid #941919;
+    border-radius: 20px;
+    font-size: 22px;
+    transition: 0.2s;
+}
+
+.login-button:hover {
+    background-color: #831717;
+    color: #fff;
+}
+
+
+/* LOGIN DIVIDER */
+
+.login-divider {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin: 25px 0;
+}
+
+.login-divider::before,
+.login-divider::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #111;
+}
+
+.login-divider span {
+    font-size: 16px;
+}
+
+
+/* SIGN UP BUTTON ON LOGIN PAGE */
+
+.signup-button {
+    display: block;
+    width: 100%;
+    height: 58px;
+    padding-top: 12px;
+    color: #e34e59;
+    background-color: #fff;
+    border: 1px solid #a52a2a;
+    border-radius: 20px;
+    font-size: 22px;
+}
+
+.signup-button:hover {
+    background-color: #a52a2a;
+    color: #fff;
+}
+
+
+/* LOGIN MESSAGE */
+
+.login-message {
+    font-size: 13px;
+    text-align: center;
+    color: #941919;
+    margin-top: 10px;
+}
+
+
+/* LOGIN RESPONSIVE DESIGN */
+
+@media (max-width: 991px) {
+
+    .brand-panel {
+        min-height: 620px;
+        border-right: none;
+        border-bottom: 1px solid #a52a2a;
+    }
+
+    .brand-content {
+        margin-top: 20px;
+    }
+
+    .campus-image {
+        width: 60%;
+        max-height: 40%;
+    }
+
+    .login-panel {
+        min-height: auto;
+        padding: 50px 25px;
+    }
+
+    .login-card {
+        max-width: 600px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .brand-panel {
+        min-height: 480px;
+        padding: 35px 15px;
+    }
+
+    .brand-content {
+        margin-top: 10px;
+    }
+
+    .logo-placeholder {
+        width: 130px;
+        height: 130px;
+        margin-bottom: 20px;
+    }
+
+    .brand-title {
+        font-size: 34px;
+    }
+
+    .campus-name {
+        gap: 8px;
+    }
+
+    .campus-name span {
+        width: 35px;
+    }
+
+    .campus-name h2 {
+        font-size: 17px;
+    }
+
+    .brand-description {
+        font-size: 16px;
+    }
+
+    .campus-image {
+        width: 85%;
+        max-height: 35%;
+        left: 10px;
+    }
+
+    .login-panel {
+        padding: 35px 15px;
+    }
+
+    .login-card {
+        padding: 30px 22px;
+        border-radius: 18px;
+    }
+
+    .login-title {
+        font-size: 29px;
+    }
+
+    .login-subtitle {
+        font-size: 15px;
+    }
+
+    .login-input-group {
+        height: 52px;
+    }
+
+    .login-input-group .form-control {
+        font-size: 15px;
+    }
+
+    .login-button,
+    .signup-button {
+        height: 52px;
+        font-size: 18px;
+    }
+
+}
+
+
+/* SIGN UP PAGE */
+
+
+/* SIGN UP CARD */
+
+.signup-panel {
+    padding: 30px;
+}
+
+.signup-card {
+    position: relative;
+    width: 88%;
+    max-width: 720px;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fff;
+    padding: 35px 55px;
+    border-radius: 22px;
+    box-shadow: 3px 5px 8px rgba(0, 0, 0, 0.25);
+}
+
+
+/* BACK BUTTON */
+
+.signup-back {
+    display: inline-flex;
+    align-items: center;
+    color: #111;
+    font-size: 30px;
+    text-decoration: none;
+    margin-bottom: 8px;
+    width: fit-content;
+}
+
+.signup-back:hover {
+    color: #941919;
+}
+
+
+/* HEADING AND DESCRIPTION */
+
+.signup-title {
+    color: #941919;
+    font-size: 38px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.signup-subtitle {
+    font-size: 19px;
+    line-height: 1.5;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+
+/* FORM FIELDS */
+
+.signup-field {
+    margin-bottom: 14px;
+}
+
+.signup-field label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.signup-input {
+    width: 100%;
+    height: 44px;
+    background-color: #ebebeb;
+    border: none;
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    box-shadow: none;
+}
+
+.signup-input:focus {
+    background-color: #ebebeb;
+    border: 1px solid #a52a2a;
+    box-shadow: none;
+}
+
+
+/* STUDENT NAME FIELDS */
+
+.signup-field .row {
+    margin-left: 0;
+    margin-right: 0;
+}
+
+
+/* PASSWORD FIELD */
+
+.signup-password-group {
+    height: 44px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.signup-password-group .signup-input {
+    height: 44px;
+}
+
+.signup-password-toggle {
+    height: 44px;
+    background-color: #ebebeb;
+    border: none;
+    font-size: 18px;
+    padding: 0 15px;
+    cursor: pointer;
+}
+
+.signup-password-toggle:hover {
+    background-color: #e1e1e1;
+}
+
+
+/* SIGN UP BUTTON */
+
+.signup-submit {
+    width: 100%;
+    height: 60px;
+    margin-top: 24px;
+    background-color: #fff;
+    color: #a52a2a;
+    border: 1px solid #a52a2a;
+    border-radius: 14px;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+.signup-submit:hover {
+    background-color: #a52a2a;
+    color: #fff;
+}
+
+
+/* LOGIN LINK */
+
+.signup-login-link {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 18px;
+    margin-bottom: 0;
+}
+
+.signup-login-link a {
+    color: #941919;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.signup-login-link a:hover {
+    text-decoration: underline;
+}
+
+
+/* SIGN UP MESSAGE */
+
+.signup-message {
+    color: #941919;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 8px;
+}
+
+
+/* SIGN UP TABLET RESPONSIVENESS */
+
+@media (max-width: 991px) {
+
+    .signup-panel {
+        padding: 40px 20px;
+    }
+
+    .signup-card {
+        width: 90%;
+        max-width: 600px;
+        min-height: auto;
+        padding: 35px 45px;
+    }
+
+    .signup-title {
+        font-size: 32px;
+    }
+
+    .signup-subtitle {
+        font-size: 16px;
+    }
+
+}
+
+
+/* SIGN UP MOBILE RESPONSIVENESS */
+
+@media (max-width: 576px) {
+
+    .signup-panel {
+        padding: 25px 15px;
+    }
+
+    .signup-card {
+        width: 100%;
+        max-width: 100%;
+        min-height: auto;
+        padding: 25px 22px;
+        border-radius: 18px;
+    }
+
+    .signup-back {
+        font-size: 24px;
+    }
+
+    .signup-title {
+        font-size: 25px;
+    }
+
+    .signup-subtitle {
+        font-size: 13px;
+        margin-bottom: 18px;
+    }
+
+    .signup-field label {
+        font-size: 12px;
+    }
+
+    .signup-input {
+        height: 38px;
+        font-size: 11px;
+    }
+
+    .signup-password-group,
+    .signup-password-group .signup-input,
+    .signup-password-toggle {
+        height: 38px;
+    }
+
+    .signup-password-toggle {
+        font-size: 15px;
+    }
+
+    .signup-submit {
+        height: 48px;
+        font-size: 17px;
+    }
+
+    .signup-login-link {
+        font-size: 11px;
+    }
+
+}
