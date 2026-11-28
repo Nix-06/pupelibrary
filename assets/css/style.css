@@ -1,5 +1,7 @@
 
-/* GENERAL STYLING */
+/* ==============================
+   GENERAL STYLING
+============================== */
 
 * {
     margin: 0;
@@ -7,8 +9,758 @@
     box-sizing: border-box;
 }
 
+html,
+body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
 body {
     font-family: 'Poppins', sans-serif;
     background-color: #fff5f5;
-    color: #111;
+    color: #111111;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 300px;
+    background-image: url("../images/pup-campus.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: #990000;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(153, 0, 0, 0.85);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding: 25px 6%;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 3px;
+}
+
+.hero-content h2 {
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.hero-search {
+    width: 100%;
+    max-width: 500px;
+    height: 40px;
+    padding: 4px 6px 4px 12px;
+    background-color: #ffffff;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hero-search > i {
+    color: #555555;
+    font-size: 16px;
+}
+
+.hero-search input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: inherit;
+    font-size: 12px;
+    color: #333333;
+}
+
+.hero-search input::placeholder {
+    color: #777777;
+}
+
+.hero-search button {
+    width: 27px;
+    height: 27px;
+    border: none;
+    border-radius: 50%;
+    background-color: #990000;
+    color: #ffffff;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+/* ==============================
+   GENERAL SECTION STYLING
+============================== */
+
+.collection-section,
+.publications-section,
+.benefits-section {
+    width: 100%;
+    padding: 28px 5%;
+    background-color: #fff5f5;
+}
+
+.publications-section {
+    border-top: 9px solid #ffffff;
+    border-bottom: 9px solid #ffffff;
+}
+
+.section-heading {
+    position: relative;
+    padding-left: 14px;
+    margin-bottom: 25px;
+}
+
+.section-heading::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3px;
+    height: 100%;
+    background-color: #990000;
+}
+
+.section-heading h2 {
+    font-size: 25px;
+    font-weight: 800;
+    margin: 0 0 4px;
+    line-height: 1.3;
+}
+
+.section-heading p {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0;
+    color: #333333;
+}
+
+
+/* ==============================
+   EXPLORE OUR COLLECTION
+============================== */
+
+.collection-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    padding: 0 9px;
+}
+
+.collection-card {
+    position: relative;
+    min-height: 250px;
+    padding: 25px 12px 40px;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 30px;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.18);
+    color: #111111;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    cursor: pointer;
+
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.25s ease;
+}
+
+.collection-card:hover {
+    background-color: #ffe4e4;
+    border-color: #e9aaaa;
+    box-shadow: 0 5px 12px rgba(153, 0, 0, 0.15);
+    transform: translateY(-4px);
+    color: #990000;
+}
+
+.collection-card:hover h3 {
+    color: #990000;
+}
+
+.collection-card:hover p {
+    color: #661111;
+}
+
+.collection-icon {
+    width: 82px;
+    height: 82px;
+    margin-bottom: 15px;
+    background-color: #fbdada;
+    border-radius: 50%;
+    color: #990000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 44px;
+    transition: background-color 0.25s ease;
+}
+
+.collection-card:hover .collection-icon {
+    background-color: #f8caca;
+}
+
+.collection-card h3 {
+    font-size: 25px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0 0 12px;
+    transition: color 0.25s ease;
+}
+
+.collection-card p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0;
+    color: #222222;
+    transition: color 0.25s ease;
+}
+
+.card-arrow {
+    position: absolute;
+    right: 24px;
+    bottom: 28px;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #fbdada;
+    color: #990000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    transition: background-color 0.25s ease,
+                color 0.25s ease;
+}
+
+.collection-card:hover .card-arrow {
+    background-color: #990000;
+    color: #ffffff;
+}
+
+
+/* ==============================
+   RECENTLY ADDED PUBLICATIONS
+============================== */
+
+.publications-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.publication-card {
+    min-height: 145px;
+    padding: 16px;
+    background-color: #ffffff;
+    border: 1px solid #eeeeee;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #111111;
+
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease,
+                box-shadow 0.25s ease,
+                transform 0.25s ease;
+}
+
+.publication-card:hover {
+    background-color: #ffe4e4;
+    border-color: #e9aaaa;
+    box-shadow: 0 5px 12px rgba(153, 0, 0, 0.15);
+    transform: translateY(-4px);
+    color: #111111;
+}
+
+.publication-icon {
+    flex-shrink: 0;
+    width: 65px;
+    height: 70px;
+    border-radius: 7px;
+    background-color: #fbdada;
+    border: 1px solid #f5c6c6;
+    color: #a00000;
+    font-size: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.25s ease;
+}
+
+.publication-card:hover .publication-icon {
+    background-color: #f8caca;
+}
+
+.publication-details {
+    min-width: 0;
+}
+
+.publication-type {
+    display: inline-block;
+    padding: 4px 9px;
+    margin-bottom: 7px;
+    background-color: #fbdada;
+    color: #990000;
+    border-radius: 6px;
+    font-size: 10px;
+    font-weight: 700;
+    transition: background-color 0.25s ease;
+}
+
+.publication-card:hover .publication-type {
+    background-color: #f5c1c1;
+    color: #990000;
+}
+
+.publication-details h3 {
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 700;
+    margin: 0 0 7px;
+    color: #111111;
+    transition: color 0.25s ease;
+}
+
+.publication-card:hover .publication-details h3 {
+    color: #990000;
+}
+
+.publication-details p {
+    font-size: 10px;
+    line-height: 1.4;
+    font-weight: 400;
+    color: #666666;
+    margin: 0;
+    transition: color 0.25s ease;
+}
+
+.publication-card:hover .publication-details p {
+    color: #661111;
+}
+
+
+/* ==============================
+   WHY USE PUP E-LIBRARY
+============================== */
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.benefit-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.benefit-card:not(:last-child) {
+    border-right: 1px solid #e8caca;
+    padding-right: 18px;
+}
+
+.benefit-icon {
+    flex-shrink: 0;
+    width: 65px;
+    height: 65px;
+    border-radius: 8px;
+    background-color: #fbdada;
+    color: #990000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+}
+
+.benefit-details {
+    min-width: 0;
+}
+
+.benefit-details h3 {
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 0 0 6px;
+}
+
+.benefit-details p {
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+    margin: 0;
+    color: #333333;
+}
+
+
+/* ==============================
+   TABLET RESPONSIVENESS
+============================== */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        min-height: 250px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-content h2 {
+        font-size: 22px;
+    }
+
+    .collection-section,
+    .publications-section,
+    .benefits-section {
+        padding: 25px 4%;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .section-heading p {
+        font-size: 12px;
+    }
+
+    .collection-grid {
+        gap: 12px;
+    }
+
+    .collection-card {
+        min-height: 210px;
+        padding: 20px 8px 35px;
+        border-radius: 22px;
+    }
+
+    .collection-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 35px;
+    }
+
+    .collection-card h3 {
+        font-size: 19px;
+    }
+
+    .collection-card p {
+        font-size: 13px;
+    }
+
+    .card-arrow {
+        width: 32px;
+        height: 32px;
+        font-size: 21px;
+        right: 12px;
+        bottom: 12px;
+    }
+
+    .publications-grid {
+        gap: 12px;
+    }
+
+    .publication-card {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .publication-icon {
+        width: 50px;
+        height: 55px;
+        font-size: 28px;
+    }
+
+    .publication-details h3 {
+        font-size: 12px;
+    }
+
+    .publication-details p {
+        font-size: 9px;
+    }
+
+    .benefits-grid {
+        gap: 12px;
+    }
+
+    .benefit-card {
+        gap: 10px;
+    }
+
+    .benefit-card:not(:last-child) {
+        padding-right: 10px;
+    }
+
+    .benefit-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 25px;
+    }
+
+    .benefit-details h3 {
+        font-size: 14px;
+    }
+
+    .benefit-details p {
+        font-size: 10px;
+    }
+}
+
+
+/* ==============================
+   MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        min-height: 210px;
+    }
+
+    .hero-content {
+        padding: 22px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-content h2 {
+        font-size: 18px;
+    }
+
+    .hero-search {
+        max-width: 100%;
+        height: 38px;
+    }
+
+    .collection-section,
+    .publications-section,
+    .benefits-section {
+        padding: 22px 5%;
+    }
+
+    .section-heading {
+        margin-bottom: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 20px;
+    }
+
+    .section-heading p {
+        font-size: 11px;
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        padding: 0;
+    }
+
+    .collection-card {
+        min-height: 180px;
+        padding: 16px 8px 35px;
+        border-radius: 18px;
+    }
+
+    .collection-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+
+    .collection-card h3 {
+        font-size: 16px;
+        margin-bottom: 7px;
+    }
+
+    .collection-card p {
+        font-size: 11px;
+    }
+
+    .card-arrow {
+        width: 28px;
+        height: 28px;
+        font-size: 18px;
+        right: 10px;
+        bottom: 10px;
+    }
+
+    .publications-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .publication-card {
+        min-height: 100px;
+        padding: 12px;
+    }
+
+    .publication-icon {
+        width: 48px;
+        height: 52px;
+        font-size: 26px;
+    }
+
+    .publication-type {
+        font-size: 9px;
+    }
+
+    .publication-details h3 {
+        font-size: 12px;
+    }
+
+    .publication-details p {
+        font-size: 9px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .benefit-card {
+        gap: 12px;
+    }
+
+    .benefit-card:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid #e8caca;
+        padding: 0 0 14px;
+    }
+
+    .benefit-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+    }
+
+    .benefit-details h3 {
+        font-size: 14px;
+    }
+
+    .benefit-details p {
+        font-size: 10px;
+    }
+}
+
+
+/* ==============================
+   SMALL MOBILE RESPONSIVENESS
+============================== */
+
+@media (max-width: 400px) {
+
+    .hero-content h1 {
+        font-size: 29px;
+    }
+
+    .hero-content h2 {
+        font-size: 16px;
+    }
+
+    .section-heading h2 {
+        font-size: 17px;
+    }
+
+    .section-heading p {
+        font-size: 10px;
+    }
+
+    .collection-card {
+        min-height: 155px;
+        padding: 13px 5px 32px;
+    }
+
+    .collection-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 26px;
+    }
+
+    .collection-card h3 {
+        font-size: 14px;
+    }
+
+    .collection-card p {
+        font-size: 10px;
+    }
+
+    .publication-card {
+        padding: 9px;
+        gap: 9px;
+    }
+
+    .publication-icon {
+        width: 42px;
+        height: 46px;
+        font-size: 23px;
+    }
+
+    .publication-details h3 {
+        font-size: 11px;
+    }
+
+    .publication-details p {
+        font-size: 8px;
+    }
+
+    .benefit-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 21px;
+    }
+
+    .benefit-details h3 {
+        font-size: 13px;
+    }
+
+    .benefit-details p {
+        font-size: 9px;
+    }
 }

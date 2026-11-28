@@ -3,7 +3,7 @@
     <div class="header-container">
 
         <!-- Website Branding -->
-        <a href="../index.html" class="header-brand">
+        <a href="../index.php" class="header-brand">
             <div class="header-logo-placeholder"></div>
 
             <div class="header-brand-text">
@@ -14,7 +14,7 @@
 
         <!-- Navigation -->
         <nav class="header-navigation">
-            <a href="../index.html" class="nav-link active">Home</a>
+            <a href="../index.php" class="nav-link active">Home</a>
             <a href="#" class="nav-link">Programs</a>
             <a href="#" class="nav-link">Research Guides</a>
             <a href="#" class="nav-link">About</a>
