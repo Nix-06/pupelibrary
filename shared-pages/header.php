@@ -1,3 +1,4 @@
+<?php $activeNav = $activeNav ?? 'home'; ?>
 
 <header class="site-header">
     <div class="header-container">
@@ -14,7 +15,7 @@
 
         <!-- Navigation -->
         <nav class="header-navigation">
-            <a href="../index.php" class="nav-link active">Home</a>
+            <a href="../index.php" class="nav-link<?= $activeNav === 'home' ? ' active' : '' ?>">Home</a>
             <a href="#" class="nav-link">Programs</a>
             <a href="#" class="nav-link">Research Guides</a>
             <a href="#" class="nav-link">About</a>
